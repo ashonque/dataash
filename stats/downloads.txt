@@ -10,3 +10,4 @@
 2026-09-16       7       5   v1.0.0-beta 7   |  clicks 5  copies ps 4 cmd 0  feedback 2
 2026-10-12       8       1   v1.0.0-beta 8   |  clicks 5  copies ps 4 cmd 0  feedback 2  |  served 1 (page 0, ps 0, link 1)
 2026-10-21       9       1   v1.0.0-beta 9   |  clicks 5  copies ps 4 cmd 0  feedback 2  |  served 1 (page 0, ps 0, link 1)
+2026-12-10      10       1   v1.0.0-beta 10   |  clicks 5  copies ps 4 cmd 0  feedback 2  |  served 1 (page 0, ps 0, link 1)
